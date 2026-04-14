@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1776126007,
+        "nama": "Buku",
+        "deskripsi": "cc",
+        "gambar": "https://www.geovolcan.com/wp-content/uploads/2024/03/1113.jpg",
+        "kategori": "Lainnya"
+    },
+    {
+        "id": 1776126424,
+        "nama": "Belajar Javascript",
+        "deskripsi": "Pelajari dasar-dasar\r\nJavascript malam ini\r\n",
+        "gambar": "https://storage.googleapis.com/danacita-website-v3-prd/website_v3/images/javascript-dalam-front-end.original.jpg",
+        "kategori": "Sekolah"
+    },
+    {
+        "id": 1776132340,
+        "nama": "Buku",
+        "deskripsi": "Dijual",
+        "gambar": "https://storage.googleapis.com/danacita-website-v3-prd/website_v3/images/javascript-dalam-front-end.original.jpg",
+        "kategori": "Pribadi"
+    }
+]
